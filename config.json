@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "fuxingloh/multi-labeler",
+    "synced_tag": "v5.0.0",
+    "synced_commit": "bcd50af464202999e57f556b4aefcf05a34abf85",
+    "archived": false
+  }
+}
